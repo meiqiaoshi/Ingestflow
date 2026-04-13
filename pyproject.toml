@@ -10,7 +10,7 @@ dependencies = [
     "pyyaml",
     "duckdb",
     "pyarrow",
-    "python-dotenv>=1.0",
+    "python-dotenv>=1.2.2",
     "psycopg2-binary>=2.9",
 ]
 
